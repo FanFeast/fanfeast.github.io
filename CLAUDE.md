@@ -58,7 +58,8 @@ git checkout -b sync-upstream && git merge upstream/master
   "require linear history" off for this reason.
 - Conflicts should only appear in our content files: `_config.yml`, `_pages/about.md`,
   `_data/navigation.yml`. Keep our content, and take upstream's structure in `_config.yml`.
-- Theme code matches upstream except one local patch in `_includes/archive-single.html`,
+- Theme code matches upstream except one local patch, in both `_includes/archive-single.html`
+  and `_layouts/single.html`,
   which hides the "Published" date on undated collection items. Without it, Jekyll shows the
   build date on every project. Keep the patch unless upstream fixes this.
 - Last synced 2026-12-06 (PR #2).
