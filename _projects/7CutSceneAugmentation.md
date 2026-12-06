@@ -4,9 +4,9 @@ collection: projects
 permalink: /projects/p7
 redirect_from:
   - /projects/7CutSceneAugmentation/
-excerpt: '(CMU 16824 Course Project [January 2023 - May 2023]) <a href="https://github.com/FanFeast/cutscene.github.io" target="_blank">Visit Project</a><br/><video src="/images/project_images/CutScene/cutscene_augmentation.mp4" autoplay loop muted playsinline controls="controls" style="max-height: 300px;">Your browser does not support the video tag.</video>'
+excerpt: '(CMU 16824 Course Project [January 2023 - May 2023]) <a href="https://fanfeast.github.io/cutscene/" target="_blank">Visit Project</a><br/><video src="/images/project_images/CutScene/cutscene_augmentation.mp4" autoplay loop muted playsinline controls="controls" style="max-height: 300px;">Your browser does not support the video tag.</video>'
 ---
-[[Project Page]](https://github.com/FanFeast/cutscene.github.io) [[Code]](https://github.com/FanFeast/NeU-NBV-prediction)
+[[Project Page]](https://fanfeast.github.io/cutscene/) [[Code]](https://github.com/FanFeast/NeU-NBV-prediction)
 
 * <b>Team:</b> [Mukul Ganwal](https://www.linkedin.com/in/mukul-ganwal/), [Aditya Rauniyar](https://adityarauniyar.com/), [Omar Alama](https://www.linkedin.com/in/omaralama/), [Yuechuan Hou](https://yuechuanhou.com/), Carnegie Mellon University (16824 Visual Learning and Recognition)
 * <b>Tech Stack:</b> Python, PyTorch, PixelNeRF / NeU-NBV, Blender, UrbanScene3D
