@@ -1,0 +1,49 @@
+# Builds the site on every pull request so a broken build is caught before it
+# reaches master (jekyll.yml only runs, and deploys, after a merge).
+name: PR build check
+
+on:
+  pull_request:
+    branches: ["master"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-build-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1.328.0
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+          cache-version: 0
+      - name: Build JS
+        run: npx --yes uglify-js assets/js/plugins/jquery.greedy-navigation.js assets/js/_main.js assets/js/theme.js -c -m -o assets/js/main.min.js
+      - name: Build with Jekyll
+        run: bundle exec jekyll build --strict_front_matter
+        env:
+          JEKYLL_ENV: production
+      - name: Check local links and images
+        run: |
+          # Every root-relative src/href in the built HTML must exist in _site.
+          missing=0
+          while read -r ref; do
+            path="${ref%%[?#]*}"
+            [ -z "$path" ] && continue
+            target="_site${path}"
+            [ -d "$target" ] && target="$target/index.html"
+            if [ ! -e "$target" ]; then echo "::error::missing $path"; missing=1; fi
+          done < <(grep -rhoE '(src|href)="/[^/"][^"]*"' _site --include='*.html' | sed -E 's/^(src|href)="//; s/"$//' | sort -u)
+          exit $missing
