@@ -1,7 +1,7 @@
 ---
 title: "CutScene: Active Vision for Next Best View Planning"
 collection: projects
-excerpt: '(CMU 16824 Course Project [January 2023 - May 2023]) <a href="" target="_blank">Visit Project</a><br/><video src="/images/CutScene-Augmentation.gif" controls="controls" style="max-height: 300px;">Your browser does not support the video tag.</video>'
+excerpt: '(CMU 16824 Course Project [January 2023 - May 2023]) <a href="https://github.com/FanFeast/cutscene.github.io" target="_blank">Visit Project</a><br/><video src="/images/project_images/CutScene/cutscene_augmentation.mp4" autoplay loop muted playsinline controls="controls" style="max-height: 300px;">Your browser does not support the video tag.</video>'
 ---
 
 ## Overview
