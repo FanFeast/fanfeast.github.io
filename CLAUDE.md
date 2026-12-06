@@ -60,7 +60,3 @@ git checkout -b sync-upstream && git merge upstream/master
   which hides the "Published" date on undated collection items. Without it, Jekyll shows the
   build date on every project. Keep the patch unless upstream fixes this.
 - Last synced 2026-12-06 (PR #2).
-
-## Known issues
-
-- `images/CutScene-Augmentation.gif` is referenced on the Projects page but missing (404).
