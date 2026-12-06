@@ -21,6 +21,8 @@ Upstream's general guidance for agents: @AGENTS.md
 - **`master` is protected.** Every change goes through a branch and a pull request. Direct
   pushes, force-pushes and deleting `master` are blocked, even for admins. No approval is
   required.
+- **Every PR runs a build check** (`.github/workflows/pr-build.yml`): a Jekyll build plus a scan
+  for root-relative links and images that don't exist. It is a required check for merging.
 - **Merging to `master` deploys.** The site builds and publishes through GitHub Actions
   (`.github/workflows/jekyll.yml`), not the legacy Pages branch build. The legacy build can't
   compile this Sass, and `assets/js/main.min.js` is not committed: the workflow builds it.
