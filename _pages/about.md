@@ -16,8 +16,8 @@ Here's my [Curriculum Vitae](https://drive.google.com/file/d/1zffJzrKkVPekjVyz5i
 
 I'm an **Applied Scientist at [Maven Robotics](https://mavenrobotics.ai)** (since August 2026), building mobile manipulation systems for warehouse logistics. My work spans both sides of the stack:
 
-- **Shipping robots:** I owned end-to-end delivery of a customer manipulation demo on Maven's mobile robot - perception, behavior-tree task logic, and integration with the base motion planner - and work on perception for palletizing and depalletizing.
-- **Robot learning:** I work on fine-grained, subtask-level evaluation of vision-language-action (VLA) policies to pinpoint why policies fail, and on world models and inverse dynamics models for learning robot actions from video.
+- **Shipping robots:** I build mobile manipulation systems for warehouses, from perception and task logic to integration with motion planning, including perception for palletizing and depalletizing.
+- **Robot learning:** I work on evaluating vision-language-action (VLA) policies and on learning robot actions from video.
 
 ## Before
 

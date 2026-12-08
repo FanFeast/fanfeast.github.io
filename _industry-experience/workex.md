@@ -41,12 +41,13 @@ author_profile: true
     <h2><a href="https://mavenrobotics.ai" target="_blank">Maven Robotics</a></h2>
     <strong>Applied Scientist</strong> [Aug 2026 – Present]  
     <ul>
-      <li>Owned end-to-end delivery of a customer manipulation demo on Maven's mobile robot: induct and deduct of thin laptop boxes, covering perception, behavior-tree task logic, and integration with the base motion planner.</li>
-      <li>Robot learning: subtask-level annotation and fine-grained evaluation of VLA policies, moving beyond binary success/failure to pinpoint failure modes and inform reward design.</li>
-      <li>Investigating world models and inverse dynamics models (VPT-style) for learning robot actions from video.</li>
-      <li>Perception for warehouse palletizing and depalletizing.</li>
+      <li>Building mobile manipulation systems for warehouse logistics, from perception and task logic to integration with motion planning.</li>
+      <li>Robot learning: evaluating vision-language-action (VLA) policies and understanding where they fail.</li>
+      <li>Exploring world models and learning robot actions from video.</li>
+      <li>Perception for palletizing and depalletizing.</li>
     </ul>
   </div>
+  <img src="/images/Maven_Logo.png" alt="Maven Robotics Logo">
 </div>
 
 ---
