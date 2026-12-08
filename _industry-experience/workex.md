@@ -5,115 +5,80 @@ permalink: /industry-experience/
 author_profile: true
 ---
 
-{% include base_path %}
+{% comment %} Jobs live in _data/experience.yml; edit that file to add or change one. {% endcomment %}
 
 <style>
-  .experience-section {
+  .xp { border-top: 1px solid var(--global-border-color); padding: 1.75rem 0 0.5rem; }
+  .xp:first-of-type { border-top: 0; padding-top: 0.5rem; }
+
+  .xp__head {
     display: flex;
-    align-items: flex-start;
-    margin-bottom: 2rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
   }
+  .xp__company { margin: 0; font-size: 1.35em; }
+  .xp__company a { color: inherit; text-decoration: none; }
+  .xp__company a:hover { text-decoration: underline; }
 
-  .experience-section img {
-    width: 250px;
-    height: auto; /* Maintain aspect ratio */
-    margin-left: 1.5rem; /* Add space between image and text */
+  /* Every logo gets the same slot and is scaled to fit it, whatever its shape. */
+  .xp__logo {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 160px;
+    height: 64px;
+    padding: 8px 12px;
+    box-sizing: border-box;
+    background: #fff; /* logos are made for white backgrounds, also in dark mode */
+    border: 1px solid var(--global-border-color);
+    border-radius: 10px;
   }
+  .xp__logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
 
-  .experience-text {
-    max-width: 70%; /* Limit the text width for better readability */
+  .xp__role { margin-top: 1.1rem; }
+  .xp__head + .xp__role { margin-top: 0; }
+  .xp__role-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    column-gap: 1rem;
   }
+  .xp__title { font-weight: bold; }
+  .xp__dates { color: var(--global-text-color-light); font-size: 0.9em; white-space: nowrap; }
+  .xp__stack { margin: 0.35rem 0 0; color: var(--global-text-color-light); font-size: 0.9em; }
+  .xp__role ul { margin: 0.6rem 0 0; }
+  .xp__role li { margin-bottom: 0.35rem; }
+  .xp__role li p { margin: 0; }
 
-  .experience-text a {
-    text-decoration: none;
-    color: inherit;
-  }
-
-  .experience-text a:hover {
-    text-decoration: underline;
+  @media (max-width: 600px) {
+    .xp__head { flex-direction: column-reverse; align-items: flex-start; gap: 0.75rem; }
+    .xp__logo { width: 128px; height: 52px; }
+    .xp__role ul { padding-left: 1.1rem; }
   }
 </style>
 
----
-
-<div class="experience-section">
-  <div class="experience-text">
-    <h2><a href="https://mavenrobotics.ai" target="_blank">Maven Robotics</a></h2>
-    <strong>Applied Scientist</strong> [Aug 2026 – Present]  
+{% for job in site.data.experience %}
+<section class="xp">
+  <div class="xp__head">
+    <h2 class="xp__company"><a href="{{ job.url }}" target="_blank" rel="noopener">{{ job.company }}</a></h2>
+    <div class="xp__logo"><img src="{{ job.logo | relative_url }}" alt="{{ job.company }} logo" loading="lazy"></div>
+  </div>
+  {% for role in job.roles %}
+  <div class="xp__role">
+    <div class="xp__role-head">
+      <span class="xp__title">{{ role.title }}</span>
+      <span class="xp__dates">{{ role.dates }}</span>
+    </div>
+    {% if role.stack %}<p class="xp__stack"><strong>Tech stack:</strong> {{ role.stack }}</p>{% endif %}
     <ul>
-      <li>Building mobile manipulation systems for warehouse logistics, from perception and task logic to integration with motion planning.</li>
-      <li>Robot learning: evaluating vision-language-action (VLA) policies and understanding where they fail.</li>
-      <li>Exploring world models and learning robot actions from video.</li>
-      <li>Perception for palletizing and depalletizing.</li>
+      {% for b in role.bullets %}<li>{{ b | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+      {% endfor %}
     </ul>
   </div>
-  <img src="/images/Maven_Logo.png" alt="Maven Robotics Logo">
-</div>
-
----
-
-<div class="experience-section">
-  <div class="experience-text">
-    <h2><a href="https://anywarerobotics.com" target="_blank">Anyware Robotics</a></h2>
-    <strong>Senior Perception Engineer (Team Lead)</strong> [Jan 2026 – Aug 2026]  
-    <ul>
-      <li>Rebuilt and grew the perception team to 5 engineers; own project scope and roadmap across 3D perception, camera systems, and learning-based work, with day-to-day technical mentorship.</li>
-      <li>Architected a custom dual-head, NMS-free segmentation model end-to-end, adding a wireframe pose-detection head for direct 3D box pose estimation — achieving 99.4 mAP@50 (+1.7 pp) and 98.7 mAP@50–95 (+2.4 pp) while cutting inference from 56 ms to 7 ms.</li>
-      <li>Overhauled the 2D/3D perception pipeline (parallelized 3-camera preprocessing, GPU-accelerated segmentation, refactored point-cloud stack), cutting 2D compute 900 ms → 90 ms and 3D 2 s → 300 ms; hid perception behind arm motion to bring the pick cycle from 12 s to 9 s and lift throughput by 100+ cases/hour.</li>
-    </ul>
-    <strong>Perception Engineer II</strong> [Jan 2024 – Dec 2025]  
-    <ul>
-      <li>Shipped an end-to-end palletizing perception stack: three RGB-D cameras reconstruct the work cell in 0.1 s, enabling a FANUC CRX25 to palletize boxes in 6.3 s each at 573 boxes/hour.</li>
-      <li>Built an active-learning MLOps workflow with ensemble uncertainty scoring using foundation models for zero-shot labeling via Label Studio on GCP & Ray — reducing manual annotation by 40% and test-to-deploy cycles to 40 minutes.</li>
-      <li>Scaled training data via synthetic generation: Blender photogrammetry + StyleGAN3 domain randomization (21 styles) expanded the dataset 8× and improved detection mAP by +4.7 pp.</li>
-      <li>Deployed optimized models with ONNX + TensorRT on GPU edge devices for real-time inference, and orchestrated a ROS 2 Humble behavior-tree and HFSM control stack with real-time fault classifiers, reducing unplanned robot downtime by 35% across pilot cells.</li>
-    </ul>
-  </div>
-  <img src="/images/AWR_Logo.png" alt="Anyware Robotics Logo">
-</div>
-
----
-
-<div class="experience-section">
-  <div class="experience-text">
-    <h2><a href="https://www.google.com">PGP Glass Private Limited</a></h2>
-    <strong>Data Science Intern</strong> [July 2022 - August 2022]  
-    <ul>
-      <li><strong>Tech Stack:</strong> Catia, SolidWorks, Coppelia Sims (V-Rep Simulator), Python (PyBullet), C/C++.</li>
-      <li>Deployed a quality control automation system for glass defect detection.</li>
-      <li>Created Python scripts to generate intelligence reports from export databases.</li>
-    </ul>
-  </div>
-  <img src="/images/PGP_Logo.png" alt="PGP LOGO">
-</div>
-
----
-
-<div class="experience-section">
-  <div class="experience-text">
-    <h2><a href="https://www.google.com">Maruti Suzuki Private Limited</a></h2>
-    <strong>Data Science Intern</strong> [January 2022 - June 2022]  
-    <ul>
-      <li><strong>Tech Stack:</strong> Python (PySpark, PyTorch), C/C++, Congos, PowerBI, AWS, Git, IBM-Cp4d.</li>
-      <li>Enhanced preprocessing pipeline with PySpark, improving speed and efficiency.</li>
-      <li>Built a database for electric vehicle charging station locations.</li>
-      <li>Developed a warning system for vehicle failure prediction.</li>
-    </ul>
-  </div>
-  <img src="/images/MS_Logo.png" alt="Maruti LOGO">
-</div>
-
----
-
-<div class="experience-section">
-  <div class="experience-text">
-    <h2><a href="https://www.google.com">Hero Motor Corp</a></h2>
-    <strong>Summer Intern</strong> [July 2021 - August 2021]  
-    <ul>
-      <li><strong>Tech Stack:</strong> Python, MS Office.</li>
-      <li>Designed packaging labels in compliance with the Packaging Commodity Act.</li>
-      <li>Conducted packaging data analysis and error detection using Python.</li>
-    </ul>
-  </div>
-  <img src="/images/Hero_Logo.png" alt="Hero LOGO">
-</div>
+  {% endfor %}
+</section>
+{% endfor %}
