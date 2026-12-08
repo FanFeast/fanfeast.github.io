@@ -38,8 +38,23 @@ author_profile: true
 
 <div class="experience-section">
   <div class="experience-text">
+    <h2><a href="https://mavenrobotics.ai" target="_blank">Maven Robotics</a></h2>
+    <strong>Applied Scientist</strong> [Aug 2026 – Present]  
+    <ul>
+      <li>Owned end-to-end delivery of a customer manipulation demo on Maven's mobile robot: induct and deduct of thin laptop boxes, covering perception, behavior-tree task logic, and integration with the base motion planner.</li>
+      <li>Robot learning: subtask-level annotation and fine-grained evaluation of VLA policies, moving beyond binary success/failure to pinpoint failure modes and inform reward design.</li>
+      <li>Investigating world models and inverse dynamics models (VPT-style) for learning robot actions from video.</li>
+      <li>Perception for warehouse palletizing and depalletizing.</li>
+    </ul>
+  </div>
+</div>
+
+---
+
+<div class="experience-section">
+  <div class="experience-text">
     <h2><a href="https://anywarerobotics.com" target="_blank">Anyware Robotics</a></h2>
-    <strong>Senior Perception Engineer (Team Lead)</strong> [Jan 2026 – Present]  
+    <strong>Senior Perception Engineer (Team Lead)</strong> [Jan 2026 – Aug 2026]  
     <ul>
       <li>Rebuilt and grew the perception team to 5 engineers; own project scope and roadmap across 3D perception, camera systems, and learning-based work, with day-to-day technical mentorship.</li>
       <li>Architected a custom dual-head, NMS-free segmentation model end-to-end, adding a wireframe pose-detection head for direct 3D box pose estimation — achieving 99.4 mAP@50 (+1.7 pp) and 98.7 mAP@50–95 (+2.4 pp) while cutting inference from 56 ms to 7 ms.</li>

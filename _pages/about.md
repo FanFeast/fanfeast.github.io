@@ -8,20 +8,29 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm **Mukul Ganwal** - a passionate roboticist driven by my love for robots and their potential to transform our world. 
+Hi, I'm **Mukul Ganwal** - a roboticist who builds robots that work in the real world, and who is increasingly focused on how they can learn to do more of it themselves.
 
 Here's my [Curriculum Vitae](https://drive.google.com/file/d/1zffJzrKkVPekjVyz5iA-gMLBF_hO8kBR/view?usp=sharing) for detailed information.
 
-I am a Senior Perception Engineer and Team Lead at Anyware Robotics, where I rebuilt and grew the perception team to 5 engineers and own the roadmap across 3D perception, camera systems, and learning-based work. My work focuses on building production-grade machine learning pipelines that enable robots to understand and interact with complex real-world environments. I ship systems that use three RGB-D cameras to reconstruct work cells in 0.1 seconds, allowing FANUC CRX25 robots to palletize boxes in 6.3 seconds each at 573 boxes/hour.
+## Now
 
-Most recently, I architected a custom dual-head, NMS-free segmentation model end-to-end — adding a wireframe pose-detection head that enables direct 3D box pose estimation — reaching 99.4 mAP@50 while cutting inference from 56 ms to 7 ms. I also overhauled the 2D/3D perception pipeline, parallelizing preprocessing across three cameras and refactoring the point-cloud stack to cut 2D compute from 900 ms to 90 ms and 3D from 2 s to 300 ms; hiding perception behind arm motion brought the pick cycle from 12 s down to 9 s and lifted throughput by 100+ cases/hour. I'm also a co-inventor on a U.S. provisional patent for multi-purpose robotic systems for warehouse automation.
+I'm an **Applied Scientist at [Maven Robotics](https://mavenrobotics.ai)** (since August 2026), building mobile manipulation systems for warehouse logistics. My work spans both sides of the stack:
 
-My expertise lies at the intersection of robotics, computer vision, and MLOps. I specialize in creating active-learning workflows that dramatically reduce data labeling requirements - achieving 40% reductions in manual annotation while maintaining rapid 40-minute test-to-deploy cycles. I've pioneered the use of synthetic data generation through Blender photogrammetry combined with StyleGAN3 domain randomization, scaling datasets by 8× and improving detection performance by 4.7 percentage points. My systems integrate seamlessly with ROS 2 architectures, incorporating behavior trees and hierarchical finite-state machines with real-time fault classification that has reduced unplanned robot downtime by 35%.
+- **Shipping robots:** I owned end-to-end delivery of a customer manipulation demo on Maven's mobile robot - perception, behavior-tree task logic, and integration with the base motion planner - and work on perception for palletizing and depalletizing.
+- **Robot learning:** I work on fine-grained, subtask-level evaluation of vision-language-action (VLA) policies to pinpoint why policies fail, and on world models and inverse dynamics models for learning robot actions from video.
 
-Before joining Anyware Robotics, I honed my skills as a Graduate Research Assistant at the BioRobotics Lab in Pennsylvania, where I engineered modular battery extraction mechanisms for Apple devices and built real-time multi-class instance segmentation pipelines achieving 98% accuracy. My journey into robotics and AI began with internships at PGP Glass and other companies, where I developed visual inspection systems with 99% defect detection accuracy and created intelligence systems that transformed business operations.
+## Before
 
-My technical toolkit spans **PyTorch, JAX, ONNX, TensorRT, CUDA, OpenCV, Open3D, PCL, and ROS/ROS2** for ML, perception, and robotics, complemented by **Docker, Kubernetes, Ray, Git, AWS, and GCP** for robust MLOps deployments. I'm proficient in **Python, C/C++, MATLAB, and Bash** across **Ubuntu LTS/Pro RT and FreeRTOS** environments, with expertise in simulation platforms like **Isaac Sim, Gazebo, and PyBullet** alongside CAD tools like **SolidWorks**.
+At **[Anyware Robotics](https://anywarerobotics.com)** (2024 - 2026) I went from Perception Engineer to Senior Perception Engineer and Team Lead, rebuilding the perception team to 5 engineers. I shipped a three-camera RGB-D palletizing stack that reconstructs the work cell in 0.1 s, designed an NMS-free dual-head segmentation model with direct 3D box pose estimation (99.4 mAP@50, 56 ms to 7 ms inference), and cut the pick cycle from 12 s to 9 s. I'm a co-inventor on a U.S. provisional patent for multi-purpose warehouse robotic systems.
 
-What drives me is the belief that robots can fundamentally improve how we work and live. Every system I build bridges the gap between cutting-edge AI research and practical robotic applications that deliver measurable impact in real manufacturing environments.
+Before that, I was a Graduate Research Assistant at the **BioRobotics Lab at Carnegie Mellon University**, building autonomous battery-extraction systems and real-time instance segmentation for e-waste recycling, while completing my M.S. in Mechanical Engineering at CMU.
+
+## Interests
+
+Robot learning (VLA policies, world models, policy evaluation and failure analysis), 3D perception, and the path from research ideas to systems that run on real robots every day.
+
+## Toolkit
+
+**PyTorch, JAX, ONNX, TensorRT, CUDA, OpenCV, Open3D, PCL, ROS/ROS2** for ML, perception, and robotics; **Docker, Kubernetes, Ray, AWS, GCP** for infrastructure; **Python, C/C++, MATLAB, Bash**; and **Isaac Sim, Gazebo, PyBullet, SolidWorks** for simulation and design.
 
 *"My heart in my work" - Andrew Carnegie*

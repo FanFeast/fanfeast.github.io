@@ -25,9 +25,9 @@ author:
   avatar           : "avatar.jpg"
   name             : "Mukul Ganwal"
   pronouns         : # example: "she/her"
-  bio              : "Perception Engineer @AnywareRobotics | Robotics/ML @CarnegieMellonUniversity"
-  location         : "Santa Clara, CA"
-  employer         : "Anyware Robotics"
+  bio              : "Applied Scientist @MavenRobotics | Robotics/ML @CarnegieMellonUniversity"
+  location         : "Bay Area, CA"
+  employer         : "Maven Robotics"
   uri              : # URL
   email            : "mukulganwal@gmail.com"
 
