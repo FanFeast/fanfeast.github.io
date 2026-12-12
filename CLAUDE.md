@@ -14,8 +14,8 @@ Upstream's general guidance for agents: @AGENTS.md
   of white margins; each is scaled into the same fixed tile. Keep role descriptions general (no
   customer or product details).
 - **Projects:** `_pages/projects.md` shows every project as the same card. Each `_projects/*.md`
-  needs `kind`, `dates`, `teaser` and `poster` in its front matter, plus `project_url` for an external
-  project site. The teaser is a short muted 640x360 clip in `images/project_images/teasers/` (cover-crop
+  needs `kind`, `dates`, `teaser` and `poster` in its front matter. Its `links` (Paper, Slides,
+  Code, Project Page...) show both on the card and as buttons on the project page. The teaser is a short muted 640x360 clip in `images/project_images/teasers/` (cover-crop
   to 16:9, crf 28, no audio, a few hundred KB) and the poster is its first frame as a JPEG. Keep the
   `excerpt` plain text.
 - **Project pages** use `_layouts/project.html` (set in `_config.yml` defaults). Its front matter adds

@@ -8,7 +8,7 @@ author_profile: true
 {% comment %}
   Every project shows as the same card. Each _projects/*.md sets in its front matter:
   kind, dates, teaser (a short 640x360 muted clip), poster (its first frame) and,
-  optionally, project_url for an external project site.
+  optionally, links (label + url), which also show on the card.
 {% endcomment %}
 
 <style>
@@ -35,8 +35,7 @@ author_profile: true
   .project-card__title a { color: inherit; text-decoration: none; }
   .project-card__title a:hover { text-decoration: underline; }
   .project-card__meta { margin: 0; color: var(--global-text-color-light); font-size: 0.8em; }
-  .project-card__links { margin-top: auto; padding-top: 0.75rem; font-size: 0.85em; }
-  .project-card__links a + a { margin-left: 1rem; }
+  .project-card__links { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: auto; padding-top: 0.75rem; font-size: 0.85em; }
 </style>
 
 <div class="project-grid">
@@ -50,7 +49,8 @@ author_profile: true
       <p class="project-card__meta">{{ project.kind }} · {{ project.dates }}</p>
       <div class="project-card__links">
         <a href="{{ project.url | relative_url }}">Read more</a>
-        {% if project.project_url %}<a href="{{ project.project_url }}" target="_blank" rel="noopener">Visit Project ↗</a>{% endif %}
+        {% for link in project.links %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }} ↗</a>
+        {% endfor %}
       </div>
     </div>
   </article>
