@@ -1,6 +1,6 @@
 ---
 title: "VLA From Scratch, Part 8: LoRA, from the adapter up"
-date: 2026-12-12 09:08:00 -0800
+date: 2026-08-25 09:59:08 -0700
 permalink: /blog/vla-from-scratch/08-lora-finetuning/
 excerpt: "+5.3% from 0.13% of the parameters"
 series: vla-from-scratch

@@ -1,6 +1,6 @@
 ---
 title: "VLA From Scratch, Part 6: Flow matching"
-date: 2026-12-12 09:06:00 -0800
+date: 2026-08-25 09:59:06 -0700
 permalink: /blog/vla-from-scratch/06-flow-matching/
 excerpt: "5× better than DDPM at half the latency"
 series: vla-from-scratch

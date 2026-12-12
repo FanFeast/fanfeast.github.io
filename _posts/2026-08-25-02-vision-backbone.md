@@ -1,6 +1,6 @@
 ---
 title: "VLA From Scratch, Part 2: Borrowing a vision encoder"
-date: 2026-12-12 09:02:00 -0800
+date: 2026-08-25 09:59:02 -0700
 permalink: /blog/vla-from-scratch/02-vision-backbone/
 excerpt: "Frozen CLIP beats a scratch CNN 68% to 0%"
 series: vla-from-scratch
