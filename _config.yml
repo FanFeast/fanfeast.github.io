@@ -267,7 +267,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   research:
-    output: true
+    output: false # no documents; the Research and Fun pages live in _pages/
     permalink: /:collection/:path/
   publications:
     output: false # template sample, unused
@@ -279,7 +279,7 @@ collections:
     output: false # template sample, unused
     permalink: /:collection/:path/
   fun:
-    output: true
+    output: false # no documents; the Research and Fun pages live in _pages/
     permalink: /:collection/:path/
 
 

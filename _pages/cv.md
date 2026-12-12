@@ -7,18 +7,39 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+<style>
+  .edu { border-top: 1px solid var(--global-border-color); padding: 1.5rem 0 0.5rem; }
+  .edu:first-of-type { border-top: 0; padding-top: 0.5rem; }
+  .edu__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 1rem; }
+  .edu__school { margin: 0; font-size: 1.35em; }
+  .edu__dates { color: var(--global-text-color-light); font-size: 0.9em; white-space: nowrap; }
+  .edu__degree { margin: 0.3rem 0 0.75rem; font-weight: bold; }
+  .edu__degree span { font-weight: normal; color: var(--global-text-color-light); }
+  .edu ul { margin: 0; }
+  .edu li { margin-bottom: 0.35rem; }
+</style>
 
-<p><h3><span style="text-align:left; display:inline-block; width:50%;">CARNEGIE MELLON UNIVERSITY</span><span style="text-align:right; display:inline-block; width:50%;">July 2022 - December 2023</span></h3></p>
+<section class="edu">
+  <div class="edu__head">
+    <h2 class="edu__school">Carnegie Mellon University</h2>
+    <span class="edu__dates">Jul 2022 – Dec 2023</span>
+  </div>
+  <p class="edu__degree">M.S. in Mechanical Engineering – Applied Advanced Study <span>· Pittsburgh, PA</span></p>
+  <ul>
+    <li><strong>GPA:</strong> 3.90 / 4.0</li>
+    <li><strong>Teaching Assistant:</strong> Robot Dynamics and Analysis (24-760), Fall 2023</li>
+    <li><strong>Coursework:</strong> Robot Dynamics and Analysis (A), ML &amp; AI for Engineers (A), Trustworthy AI Autonomy (A), Introduction to Deep Learning (A), Bioinspired Robot Design (A)</li>
+  </ul>
+</section>
 
-  *  GPA - 3.90 
-  *  <b>Teaching Assistant</b> Fall2023-Robot Dynamics and Analysis (24760)
-  *  Relevant Course Work : Robot Dynamics and Analysis(A), ML & AI for Engineers(A), Trustworthy AI Autonomy(A), Introduction to Deep Learning(A), Bioinspired Robot design(A)
-
-
-
-<p><h3><span style="text-align:left; display:inline-block; width:50%;">VELLORE INSTITUTE OF TECHNOLOGY</span><span style="text-align:right; display:inline-block; width:50%;">July 2018 -July 2022</span></h3></p>
-<h4></h4>
-
-  *  GPA - 8.95/10 (89.5%)
-  *  Relevant Course Work -> Robotics, Product Development and Management, Computer Aided Design/Computer Aided
+<section class="edu">
+  <div class="edu__head">
+    <h2 class="edu__school">Vellore Institute of Technology</h2>
+    <span class="edu__dates">Jul 2018 – Jul 2022</span>
+  </div>
+  <p class="edu__degree">B.Tech in Mechanical Engineering <span>· Vellore, India</span></p>
+  <ul>
+    <li><strong>GPA:</strong> 8.95 / 10 (89.5%)</li>
+    <li><strong>Coursework:</strong> Robotics, Product Development and Management, Computer-Aided Design and Manufacturing (CAD/CAM)</li>
+  </ul>
+</section>
