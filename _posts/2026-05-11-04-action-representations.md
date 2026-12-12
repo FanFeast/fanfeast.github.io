@@ -1,6 +1,6 @@
 ---
 title: "VLA From Scratch, Part 4: How do you represent an action?"
-date: 2026-08-25 09:59:04 -0700
+date: 2026-05-11 09:48:11 -0700
 permalink: /blog/vla-from-scratch/04-action-representations/
 excerpt: "Chunking doubles success; diffusion scores 0%"
 series: vla-from-scratch

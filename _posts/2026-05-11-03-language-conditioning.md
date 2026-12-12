@@ -1,6 +1,6 @@
 ---
 title: "VLA From Scratch, Part 3: Teaching it to read"
-date: 2026-08-25 09:59:03 -0700
+date: 2026-05-11 00:05:03 -0700
 permalink: /blog/vla-from-scratch/03-language-conditioning/
 excerpt: "Cross-attention loses to concat, 40× slower"
 series: vla-from-scratch

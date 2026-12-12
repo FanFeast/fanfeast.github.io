@@ -1,6 +1,6 @@
 ---
 title: "VLA From Scratch, Part 9: Latency is the last boss"
-date: 2026-08-25 09:59:09 -0700
+date: 2026-07-20 14:46:33 -0700
 permalink: /blog/vla-from-scratch/09-eval-and-deploy/
 excerpt: "Async: +5.1% overhead vs sync's +22.8%"
 series: vla-from-scratch

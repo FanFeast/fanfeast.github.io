@@ -2,9 +2,9 @@
 title: "VLA From Scratch"
 collection: projects
 permalink: /projects/p8
-excerpt: 'Personal Project, Aug 2026'
+excerpt: 'Personal Project, Apr 2026 – Aug 2026'
 kind: Personal Project
-dates: Aug 2026
+dates: Apr 2026 – Aug 2026
 teaser: /images/project_images/teasers/p8.mp4
 poster: /images/project_images/teasers/p8.jpg
 links:
