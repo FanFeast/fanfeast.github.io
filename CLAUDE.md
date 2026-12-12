@@ -9,6 +9,15 @@ Upstream's general guidance for agents: @AGENTS.md
 
 - **Content:** `_pages/` (about, cv, fun, projects, research), `_industry-experience/`,
   `_projects/`, `_research/`, `_fun/`. Media lives in `images/` and `images/project_images/`.
+- **Industry Experience:** jobs live in `_data/experience.yml`, newest first;
+  `_industry-experience/workex.md` only loops over them. Logos go in `images/*_Logo.png`, trimmed
+  of white margins; each is scaled into the same fixed tile. Keep role descriptions general (no
+  customer or product details).
+- **Projects:** `_pages/projects.md` shows every project as the same card. Each `_projects/*.md`
+  needs `kind`, `dates`, `teaser` and `poster` in its front matter, plus `project_url` for an external
+  project site. The teaser is a short muted 640x360 clip in `images/project_images/teasers/` (cover-crop
+  to 16:9, crf 28, no audio, a few hundred KB) and the poster is its first frame as a JPEG. Keep the
+  `excerpt` plain text.
 - **Site config and sidebar:** `_config.yml`. The `author:` block feeds the sidebar.
   `_data/authors.yml` is upstream's sample file and is unused.
 - **Top menu:** `_data/navigation.yml`.
@@ -27,6 +36,8 @@ Upstream's general guidance for agents: @AGENTS.md
   (`.github/workflows/jekyll.yml`), not the legacy Pages branch build. The legacy build can't
   compile this Sass, and `assets/js/main.min.js` is not committed: the workflow builds it.
 - Commit messages and PR descriptions carry no AI attribution lines.
+- For stacked PRs: the build check doesn't run when GitHub retargets a PR to `master`. Merge `master`
+  into the branch and push to trigger it.
 
 ## Building locally
 
