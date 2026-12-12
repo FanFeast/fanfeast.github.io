@@ -191,7 +191,11 @@ exclude:
   - tmp
   # Template sample content we don't use. Kept in the repo so upstream syncs stay clean,
   # but left out of the site (and the sitemap).
-  - _posts
+  - _posts/2012-08-14-blog-post-1.md
+  - _posts/2013-08-14-blog-post-2.md
+  - _posts/2014-08-14-blog-post-3.md
+  - _posts/2015-08-14-blog-post-4.md
+  - _posts/2199-01-01-future-post.md
   - files/slides1.pdf
   - files/slides2.pdf
   - files/slides3.pdf

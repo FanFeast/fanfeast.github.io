@@ -18,6 +18,13 @@ Upstream's general guidance for agents: @AGENTS.md
   Code, Project Page...) show both on the card and as buttons on the project page. The teaser is a short muted 640x360 clip in `images/project_images/teasers/` (cover-crop
   to 16:9, crf 28, no audio, a few hundred KB) and the poster is its first frame as a JPEG. Keep the
   `excerpt` plain text.
+- **Blog:** posts live in `_posts/` (the template's sample posts there are listed one by one in
+  `exclude:`), and `/blog/` (`_pages/blog.md`) lists series. The VLA From Scratch series is the
+  `blog/` drafts from `~/src/vla-from-scratch`, with `series: vla-from-scratch` and `part: N` in front
+  matter, permalinks under `/blog/vla-from-scratch/`, and diagrams in `images/blog/vla/`.
+  Each post is dated by the commit that finished its chapter. The public repo was squashed on
+  2026-08-25, so those dates come from the pre-squash history (reflog commit `d6c5542` in the local
+  clone; also on the T7 backup).
 - **Project pages** use `_layouts/project.html` (set in `_config.yml` defaults). Its front matter adds
   `links` (label + url buttons), `tech_stack`, `summary` (list) and optional `team`; the body is plain
   `##` sections. Put every image or video in `{% include project-figure.html src="..." caption="Fig. N: ..." width="..." %}`:
