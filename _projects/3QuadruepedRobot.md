@@ -2,7 +2,11 @@
 title: "Quadruped Robot"
 collection: projects
 permalink: /projects/p3
-excerpt: 'Independent Group Project [October 2019 - December 2021]<br/><video src="/images/project_images/QuadrupedRobot/Quad_project_simulation_3.mp4" controls="controls" style="max-height: 300px;">'
+excerpt: 'Independent Group Project, Oct 2019 – Dec 2021'
+kind: Independent Group Project
+dates: Oct 2019 – Dec 2021
+teaser: /images/project_images/teasers/p3.mp4
+poster: /images/project_images/teasers/p3.jpg
 ---
 [[Notion]](https://common-bathtub-ada.notion.site/Quadrupled-Project-5025fb31b81147499df83d656a3e7b42) [[GitHub]](https://github.com/FanFeast/Quadruped_Robot)
 

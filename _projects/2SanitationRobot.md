@@ -2,7 +2,11 @@
 title: "Sanitation Robot"
 collection: projects
 permalink: /projects/p2
-excerpt: 'Independent Group Project [June 2020 - February 2021]<br/><video src="/images/project_images/SanitationRobot/Sanitation_Robot_Video_Simulation.mp4" controls="controls" style="max-height: 300px;">'
+excerpt: 'Independent Group Project, Jun 2020 – Feb 2021'
+kind: Independent Group Project
+dates: Jun 2020 – Feb 2021
+teaser: /images/project_images/teasers/p2.mp4
+poster: /images/project_images/teasers/p2.jpg
 ---
 [[report]](https://drive.google.com/file/d/1jr6RCCDWNcdROn00SAsmR9s1Q2w9nzuz/view?usp=share_link)
 * <b>Tech Stack:</b> Python, V-Rep(coppeliaSim), SolidWorks

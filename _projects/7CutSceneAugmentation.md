@@ -4,7 +4,12 @@ collection: projects
 permalink: /projects/p7
 redirect_from:
   - /projects/7CutSceneAugmentation/
-excerpt: '(CMU 16824 Course Project [January 2023 - May 2023]) <a href="https://fanfeast.github.io/cutscene/" target="_blank">Visit Project</a><br/><video src="/images/project_images/CutScene/cutscene_augmentation.mp4" autoplay loop muted playsinline controls="controls" style="max-height: 300px;">Your browser does not support the video tag.</video>'
+excerpt: 'CMU 16824 Course Project, Jan 2023 – May 2023'
+kind: CMU 16824 Course Project
+dates: Jan 2023 – May 2023
+teaser: /images/project_images/teasers/p7.mp4
+poster: /images/project_images/teasers/p7.jpg
+project_url: https://fanfeast.github.io/cutscene/
 ---
 [[Project Page]](https://fanfeast.github.io/cutscene/) [[Code]](https://github.com/FanFeast/NeU-NBV-prediction)
 

@@ -2,7 +2,11 @@
 title: "Passive Energy Saving Robot Leg Design"
 collection: projects
 permalink: /projects/p6
-excerpt: 'Academic Group Project [January 2023 - May 2023]<br/><video src="/images/project_images/PassiveEnergySavingRobotLeg/Leg_Design_Video_0.mp4" controls="controls" style="max-height: 300px;">>'
+excerpt: 'Academic Group Project, Jan 2023 – May 2023'
+kind: Academic Group Project
+dates: Jan 2023 – May 2023
+teaser: /images/project_images/teasers/p6.mp4
+poster: /images/project_images/teasers/p6.jpg
 ---
 [[GitHub]](https://github.com/zixinz990/tmotor_control.git) [[PPT]](https://drive.google.com/file/d/1YH2SXor0f9zLILvrttu8ooUXfFZA1RXS/view?usp=sharing) [[Report]](https://drive.google.com/file/d/10C_aoFh_Ykzs-RlOpSs_AOkqbiSgTQIf/view?usp=sharing)
 * <b>Tech Stack:</b> Python, GitHub, C/C++ 
