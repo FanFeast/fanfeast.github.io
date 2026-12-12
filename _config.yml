@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Mukul Ganwal"
 title_separator          : "-"
 name                     : &name "Mukul Ganwal"
-description              : &description "personal description"
+description              : &description "Mukul Ganwal: Applied Scientist working on robot learning, VLAs and 3D perception for warehouse robots."
 url                      : https://fanfeast.github.io # the base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "FanFeast/fanfeast.github.io"
@@ -189,6 +189,39 @@ exclude:
   - Rakefile
   - README
   - tmp
+  # Template sample content we don't use. Kept in the repo so upstream syncs stay clean,
+  # but left out of the site (and the sitemap).
+  - _posts
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - files/bibtex1.bib
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/publications.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - markdown_generator
+  - scripts
+  - AGENTS.md
+  - CLAUDE.md
+  - README.md
+  - Dockerfile
+  - docker-compose.yaml
+  - _config_docker.yml
   - vendor
 keep_files:
   - .git
@@ -221,7 +254,7 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false # template sample, unused
     permalink: /:collection/:path/
   industry-experience:
     output: true
@@ -233,13 +266,13 @@ collections:
     output: true
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false # template sample, unused
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false # template sample, unused
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false # template sample, unused
     permalink: /:collection/:path/
   fun:
     output: true

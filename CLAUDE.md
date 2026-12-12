@@ -27,8 +27,9 @@ Upstream's general guidance for agents: @AGENTS.md
   `_data/authors.yml` is upstream's sample file and is unused.
 - **Top menu:** `_data/navigation.yml`.
 - The template's sample content (`_posts/`, `_publications/`, `_talks/`, `_teaching/`,
-  `_portfolio/`) is still here but not linked from the menu. It is left in place so upstream
-  syncs stay clean.
+  `_portfolio/`, demo pages in `_pages/`, `files/slides*.pdf`) stays in the repo so upstream
+  syncs stay clean, but is kept off the site: those collections have `output: false` and the rest
+  is in `exclude:` in `_config.yml`. After a sync, check the live sitemap for new sample pages.
 
 ## Workflow
 
