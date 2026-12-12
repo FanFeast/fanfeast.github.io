@@ -44,6 +44,7 @@ jobs:
             [ -z "$path" ] && continue
             target="_site${path}"
             [ -d "$target" ] && target="$target/index.html"
+            [ ! -e "$target" ] && [ -e "$target.html" ] && target="$target.html"  # extension-less permalinks, e.g. /projects/p1
             if [ ! -e "$target" ]; then echo "::error::missing $path"; missing=1; fi
           done < <(grep -rhoE '(src|href)="/[^/"][^"]*"' _site --include='*.html' | sed -E 's/^(src|href)="//; s/"$//' | sort -u)
           exit $missing
