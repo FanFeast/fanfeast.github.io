@@ -1,0 +1,20 @@
+{% comment %}
+  A figure on a project page.
+    src:      one path, or several separated by commas to show them side by side (.mp4 = video)
+    caption:  text under the figure (optional)
+    alt:      alt text (defaults to the caption)
+    width:    max width in px (optional; defaults to the full column)
+    controls: "true" shows a normal video player; otherwise videos autoplay muted on a loop, like a GIF
+{% endcomment %}
+{% assign srcs = include.src | split: "," %}
+<figure class="project-figure"{% if include.width %} style="max-width: {{ include.width }}px"{% endif %}>
+  <div class="project-figure__media">
+  {% for raw in srcs %}{% assign s = raw | strip %}
+    {% if s contains ".mp4" %}
+      {% if include.controls == "true" %}<video src="{{ s | relative_url }}" controls preload="metadata" playsinline></video>
+      {% else %}<video src="{{ s | relative_url }}" autoplay loop muted playsinline></video>{% endif %}
+    {% else %}<img src="{{ s | relative_url }}" alt="{{ include.alt | default: include.caption }}" loading="lazy">{% endif %}
+  {% endfor %}
+  </div>
+  {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

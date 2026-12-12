@@ -18,6 +18,11 @@ Upstream's general guidance for agents: @AGENTS.md
   project site. The teaser is a short muted 640x360 clip in `images/project_images/teasers/` (cover-crop
   to 16:9, crf 28, no audio, a few hundred KB) and the poster is its first frame as a JPEG. Keep the
   `excerpt` plain text.
+- **Project pages** use `_layouts/project.html` (set in `_config.yml` defaults). Its front matter adds
+  `links` (label + url buttons), `tech_stack`, `summary` (list) and optional `team`; the body is plain
+  `##` sections. Put every image or video in `{% include project-figure.html src="..." caption="Fig. N: ..." width="..." %}`:
+  comma-separate `src` for side-by-side, `.mp4` autoplays muted like a GIF unless `controls="true"`.
+  Convert GIFs to MP4 rather than committing them.
 - **Site config and sidebar:** `_config.yml`. The `author:` block feeds the sidebar.
   `_data/authors.yml` is upstream's sample file and is unused.
 - **Top menu:** `_data/navigation.yml`.
