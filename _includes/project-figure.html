@@ -9,7 +9,7 @@
 {% assign srcs = include.src | split: "," %}
 <figure class="project-figure"{% if include.width %} style="max-width: {{ include.width }}px"{% endif %}>
   <div class="project-figure__media">
-  {% for s in srcs %}{% assign s = s | strip %}
+  {% for raw in srcs %}{% assign s = raw | strip %}
     {% if s contains ".mp4" %}
       {% if include.controls == "true" %}<video src="{{ s | relative_url }}" controls preload="metadata" playsinline></video>
       {% else %}<video src="{{ s | relative_url }}" autoplay loop muted playsinline></video>{% endif %}
