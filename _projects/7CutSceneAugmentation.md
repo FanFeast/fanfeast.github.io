@@ -9,7 +9,6 @@ kind: CMU 16824 Course Project
 dates: Jan 2023 – May 2023
 teaser: /images/project_images/teasers/p7.mp4
 poster: /images/project_images/teasers/p7.jpg
-project_url: https://fanfeast.github.io/cutscene/
 links:
   - label: Project Page
     url: https://fanfeast.github.io/cutscene/
