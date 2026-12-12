@@ -7,39 +7,37 @@ kind: Independent Group Project
 dates: Jun 2020 – Feb 2021
 teaser: /images/project_images/teasers/p2.mp4
 poster: /images/project_images/teasers/p2.jpg
+links:
+  - label: Report
+    url: https://drive.google.com/file/d/1jr6RCCDWNcdROn00SAsmR9s1Q2w9nzuz/view?usp=share_link
+tech_stack: Python, CoppeliaSim (V-REP), SolidWorks
+summary:
+  - Led a team of twelve students to design and prototype a modular sanitation robot that can be upgraded or downgraded by adding or removing blocks.
+  - Designed the modules for control and power, sensing and camera, dry/wet mopping and vacuum, and UV-light sanitation.
+  - Implemented two operating modes, a systematic A* coverage path for empty rooms and a random, obstacle-avoiding mode for when people are around, and simulated them in CoppeliaSim.
+  - Sold nine prototypes to early customers, mainly libraries and gyms.
 ---
-[[report]](https://drive.google.com/file/d/1jr6RCCDWNcdROn00SAsmR9s1Q2w9nzuz/view?usp=share_link)
-* <b>Tech Stack:</b> Python, V-Rep(coppeliaSim), SolidWorks
-* <b> Summary </b>
-    -  Created a CAD design and prototype of a sanitation robot as a team lead of twelve students
-    -  Analyzed stability and implemented trot, canter and pace gait to analyses the various performance
-    -  Redesigned the legs of the quadruped robot making it capable of performing backflips; conducted kinematic workspace analysis of the robot and using the kinematic equation of motions and Simulink
 
-* <b>In-Depth</b>
-    * <p style="text-align: justify;"><b>Introduction</b><br>The purpose of this project is to develop a modular sanitation robot that can be easily upgraded or downgraded by adding or removing specific blocks. The aim is to provide a cost-effective solution to customers, as they won't have to buy an entirely new robot to make changes in its features. This was accomplished by creating a robot that will include specialized blocks designed for specific purposes like motor and sensor controllers, wiring for camera and input, dry/wet mop, vacuum, and UV light sanitation.</p>
-    
-    <div style="text-align:center">
-    <img src="/images/project_images/SanitationRobot/Sanitation_Robot_1.png" alt="Robot_Render" style="width:700px;height:300px;">
-    </div>
-    <figcaption style="text-align: center;"><u><em>Fig-1 Pioneer3DX robot</em></u></figcaption>
-    
-    * <p style="text-align: justify;"><b>Mechanical Design</b><br>We used the older robot design called Pioneer3dx (Fig-1) as the base for our sanitation robot and then made significant upgrades to its design. We divided the robot into modular blocks (as seen in Fig-2), and each block was designed to perform a particular task. Block 1 contained the robot's motor and sensor controllers and battery, block 2 included sensors and wiring for camera and input, block 3 was responsible for dry, wet mop and vacuum, and block 0 was the UV light sanitation module.</p>
-    
-    <div style="text-align:center">
-    <img src="/images/project_images/SanitationRobot/Sanitation_Robot_2.png" alt="Robot_Render" style="width:500px;height:450px;">
-    </div>
-    <figcaption style="text-align: center;"><u><em>Fig-2 Render of the Sanitation Robot</em></u></figcaption>
-    
-    * <p style="text-align: justify;"><b>Working</b><br>The sanitation robot had two modes of operation, i.e., systematic clean-up (as shown in Fig-3) and random (as can be seen in simulation-1). The systematics clean-up mode was triggered when the room was empty, and the robot followed a fixed path while sanitizing and mopping the entire place using the A*Star algorithm. On the other hand, the random mode enabled the robot to move randomly without colliding with objects/obstacles and humans.</p>
-    
-    <div style="text-align:center">
-    <img src="/images/project_images/SanitationRobot/Sanitation_Robot_3.png" alt="Robot_Render" style="width:500px;height:450px;">
-    </div>
-    <figcaption style="text-align: center;"><u><em>Fig-3 Systematic clean-up path for the robot</em></u></figcaption>
-    
-    * <p style="text-align: justify;"><b>Conclusion</b><br>In conclusion, we successfully designed and built a modular sanitation robot that could be easily upgraded or downgraded by adding or removing specific blocks. We sold nine prototypes of the robot to initial investors, particularly those who owned libraries and gyms, as they would benefit the most from such a product. The robot's two modes of operation, i.e., systematics clean-up and random, provided flexibility in its functionality, making it a reliable and effective solution for customers.</p>
-    
-    <div style="text-align:center">
-    <video src="/images/project_images/SanitationRobot/Sanitation_Robot_Video_Simulation.mp4" controls="controls" style="width:750px;height:500px;"></video>
-    </div>
-    <figcaption style="text-align: center;"><u><em>Simulation-1 Random Motion capabilities of the Robot</em></u></figcaption>
+## Introduction
+
+The goal of this project was a modular sanitation robot that can be easily upgraded or downgraded by adding or removing specific blocks. This is a cost-effective solution for customers, who don't have to buy an entirely new robot to change its features. The robot is built from specialized blocks for specific purposes: motor and sensor controllers, wiring for the camera and inputs, dry/wet mopping, vacuuming, and UV-light sanitation.
+
+{% include project-figure.html src="/images/project_images/SanitationRobot/Sanitation_Robot_1.png" caption="Fig. 1: The Pioneer 3-DX robot" width="650" %}
+
+## Mechanical design
+
+We used the Pioneer 3-DX (Fig. 1) as the base for our sanitation robot and made significant upgrades to its design. We divided the robot into modular blocks (Fig. 2), each designed for a particular task: block 1 holds the motor and sensor controllers and the battery, block 2 the sensors and wiring for the camera and inputs, block 3 the dry mop, wet mop and vacuum, and block 0 is the UV-light sanitation module.
+
+{% include project-figure.html src="/images/project_images/SanitationRobot/Sanitation_Robot_2.png" caption="Fig. 2: Render of the sanitation robot" width="480" %}
+
+## How it works
+
+The robot has two modes of operation: systematic clean-up (Fig. 3) and random (Video 1). Systematic clean-up runs when the room is empty: the robot follows a fixed path planned with A* while sanitizing and mopping the entire space. In random mode the robot moves around freely without colliding with objects, obstacles or people.
+
+{% include project-figure.html src="/images/project_images/SanitationRobot/Sanitation_Robot_3.png" caption="Fig. 3: Systematic clean-up path" width="420" %}
+
+{% include project-figure.html src="/images/project_images/SanitationRobot/Sanitation_Robot_Video_Simulation.mp4" caption="Video 1: Random motion in simulation" controls="true" width="700" %}
+
+## Conclusion
+
+We designed and built a modular sanitation robot that can be easily upgraded or downgraded by adding or removing blocks. We sold nine prototypes to initial investors, particularly owners of libraries and gyms, who benefit most from such a product. The two modes of operation make it flexible, reliable and effective for customers.

@@ -1,0 +1,68 @@
+---
+layout: single
+---
+{% comment %}
+  Layout for _projects/*.md. Front matter it reads: kind, dates, links (label + url),
+  team (Markdown, optional), tech_stack, summary (list of Markdown strings).
+  Figures in the body use {% include project-figure.html %}.
+{% endcomment %}
+<style>
+  .project-meta { margin: -0.5em 0 1em; color: var(--global-text-color-light); font-size: 0.9em; }
+  .project-links { display: flex; flex-wrap: wrap; gap: 0.5em; margin-bottom: 1.5em; }
+  .page__content .project-links a.project-link {
+    display: inline-block;
+    padding: 0.35em 0.9em;
+    border: 1px solid var(--global-border-color);
+    border-radius: 999px;
+    color: var(--global-text-color);
+    font-size: 0.85em;
+    text-decoration: none;
+  }
+  .page__content .project-links a.project-link:hover { border-color: var(--global-link-color); color: var(--global-link-color); }
+  .project-overview {
+    padding: 1em 1.25em;
+    margin-bottom: 2em;
+    border: 1px solid var(--global-border-color);
+    border-radius: 10px;
+  }
+  .project-overview p { margin: 0 0 0.5em; }
+  .project-overview ul { margin: 0.25em 0 0; }
+  .project-overview li { margin-bottom: 0.3em; }
+  .page__content h2 { margin-top: 1.75em; }
+  .page__content .project-figure { display: block; margin: 1.5em auto; text-align: center; }
+  .project-figure__media { display: flex; gap: 0.75em; justify-content: center; align-items: flex-start; }
+  .project-figure__media > * { flex: 1 1 0; min-width: 0; }
+  .project-figure img, .project-figure video { display: block; width: 100%; height: auto; margin: 0 auto; border-radius: 6px; }
+  .page__content .project-figure figcaption {
+    margin: 0.6em 0 0;
+    font-family: inherit;
+    font-size: 0.8em;
+    text-align: center;
+    color: var(--global-text-color-light);
+  }
+  @media (max-width: 600px) { .project-figure__media { flex-direction: column; } }
+</style>
+
+{% if page.kind or page.dates %}<p class="project-meta">{{ page.kind }}{% if page.kind and page.dates %} · {% endif %}{{ page.dates }}</p>{% endif %}
+
+{% if page.links %}
+<div class="project-links">
+  {% for link in page.links %}<a class="project-link" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if page.tech_stack or page.summary or page.team %}
+<div class="project-overview">
+  {% if page.team %}<p><strong>Team:</strong> {{ page.team | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
+  {% if page.tech_stack %}<p><strong>Tech stack:</strong> {{ page.tech_stack }}</p>{% endif %}
+  {% if page.summary %}
+  <ul>
+    {% for item in page.summary %}<li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</div>
+{% endif %}
+
+{{ content }}
