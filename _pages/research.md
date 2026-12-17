@@ -82,7 +82,7 @@ I'm interested in **robot learning that holds up on real robots**: policies that
     <span class="rs__dates">Jan 2023 – May 2023</span>
   </div>
   <p class="rs__sub">CMU 16-824 Visual Learning and Recognition</p>
-  <p class="rs__links"><a href="/cutscene/">Project Page ↗</a><a href="https://github.com/FanFeast/NeU-NBV-prediction">Code ↗</a></p>
+  <p class="rs__links"><a href="https://fanfeast.github.io/cutscene/">Project Page ↗</a><a href="https://github.com/FanFeast/NeU-NBV-prediction">Code ↗</a></p>
   <ul>
     <li>Extended uncertainty-aware next best view planning (NeU-NBV) from small objects to large outdoor scenes, with a scene-splitting augmentation that let the planner generalize to a 90° viewing range despite training on at most 60°.</li>
   </ul>
