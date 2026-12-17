@@ -1,7 +1,10 @@
 ---
+header:
+  og_image: og/p6.png
 title: "Passive Energy Saving Robot Leg Design"
 collection: projects
 permalink: /projects/p6
+description: "Designed and built a robot leg that uses springs in place of tendons to store kinetic energy, and a control system that exploits the elastic energy stored in the springs."
 excerpt: 'Academic Group Project, Jan 2023 – May 2023'
 kind: Academic Group Project
 dates: Jan 2023 – May 2023

@@ -1,7 +1,10 @@
 ---
+header:
+  og_image: og/p2.png
 title: "Sanitation Robot"
 collection: projects
 permalink: /projects/p2
+description: "Led a team of twelve students to design and prototype a modular sanitation robot that can be upgraded or downgraded by adding or removing blocks."
 excerpt: 'Independent Group Project, Jun 2020 – Feb 2021'
 kind: Independent Group Project
 dates: Jun 2020 – Feb 2021

@@ -1,7 +1,10 @@
 ---
+header:
+  og_image: og/p8.png
 title: "VLA From Scratch"
 collection: projects
 permalink: /projects/p8
+description: "A ten-chapter, build-it-yourself tutorial for Vision-Language-Action models: each chapter adds exactly one concept, with runnable code, a Colab notebook, tests and a locked environment."
 excerpt: 'Personal Project, Apr 2026 – Aug 2026'
 kind: Personal Project
 dates: Apr 2026 – Aug 2026

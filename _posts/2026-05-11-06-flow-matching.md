@@ -1,4 +1,6 @@
 ---
+header:
+  og_image: og/vla-06.png
 title: "VLA From Scratch, Part 6: Flow matching"
 date: 2026-05-11 17:32:47 -0700
 permalink: /blog/vla-from-scratch/06-flow-matching/

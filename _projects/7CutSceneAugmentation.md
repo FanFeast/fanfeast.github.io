@@ -1,9 +1,12 @@
 ---
+header:
+  og_image: og/p7.png
 title: "CutScene: Active Vision for Next Best View Planning"
 collection: projects
 permalink: /projects/p7
 redirect_from:
   - /projects/7CutSceneAugmentation/
+description: "Extended next best view (NBV) planning with uncertainty-aware neural rendering (NeU-NBV) from small indoor objects to large outdoor scenes."
 excerpt: 'CMU 16824 Course Project, Jan 2023 – May 2023'
 kind: CMU 16824 Course Project
 dates: Jan 2023 – May 2023

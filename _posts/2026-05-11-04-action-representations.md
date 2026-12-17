@@ -1,4 +1,6 @@
 ---
+header:
+  og_image: og/vla-04.png
 title: "VLA From Scratch, Part 4: How do you represent an action?"
 date: 2026-05-11 09:48:11 -0700
 permalink: /blog/vla-from-scratch/04-action-representations/

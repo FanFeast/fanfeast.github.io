@@ -1,7 +1,10 @@
 ---
+header:
+  og_image: og/p1.png
 title: "Oxygen Concentrator"
 collection: projects
 permalink: /projects/p1
+description: "Developed a portable, hydrogen peroxide-based oxygen concentrator as a safer, eco-friendly alternative to existing products, with water as the only byproduct and no electricity needed."
 excerpt: 'Academic Group Project, Feb 2019 – Jun 2019'
 kind: Academic Group Project
 dates: Feb 2019 – Jun 2019

@@ -136,13 +136,13 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &twitter
+  username               : &twitter "FanFeast_"
 facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : og-image.png   # Social media default site image (lives in /images/)
-og_description           :  # Social media default site image description
+og_image                 : og/site.png    # Social media default site image (lives in /images/)
+og_description           : *description  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -220,6 +220,7 @@ exclude:
   - talkmap_out.ipynb
   - markdown_generator
   - scripts
+  - tools
   - AGENTS.md
   - CLAUDE.md
   - README.md

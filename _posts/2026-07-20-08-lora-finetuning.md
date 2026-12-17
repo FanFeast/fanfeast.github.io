@@ -1,4 +1,6 @@
 ---
+header:
+  og_image: og/vla-08.png
 title: "VLA From Scratch, Part 8: LoRA, from the adapter up"
 date: 2026-07-20 12:35:27 -0700
 permalink: /blog/vla-from-scratch/08-lora-finetuning/
