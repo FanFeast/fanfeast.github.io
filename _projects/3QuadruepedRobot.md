@@ -1,7 +1,10 @@
 ---
+header:
+  og_image: og/p3.png
 title: "Quadruped Robot"
 collection: projects
 permalink: /projects/p3
+description: "Led a team of four students to design and prototype a quadruped walking robot with yaw, pitch and roll control, and implemented trot, canter and pace gaits to compare the performance and stability of each."
 excerpt: 'Independent Group Project, Oct 2019 – Dec 2021'
 kind: Independent Group Project
 dates: Oct 2019 – Dec 2021

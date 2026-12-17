@@ -1,7 +1,10 @@
 ---
+header:
+  og_image: og/p4.png
 title: "Lunar PitProbe: Auto Landing & Efficient Rover Routing"
 collection: projects
 permalink: /projects/p4
+description: "In a team of four students, built an algorithm that automates finding the best landing sites around pits on the lunar surface from mesh-grid data of the terrain."
 excerpt: 'Academic Group Project, Sep 2022 – Dec 2022'
 kind: Academic Group Project
 dates: Sep 2022 – Dec 2022

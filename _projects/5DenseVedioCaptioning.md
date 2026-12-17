@@ -1,7 +1,10 @@
 ---
+header:
+  og_image: og/p5.png
 title: "Dense Video Captioning with Semantic Alignment"
 collection: projects
 permalink: /projects/p5
+description: "Proposed semantic alignment for dense video captioning, a video feature tuner trained with a contrastive loss against CLIP caption embeddings so that video features carry caption semantics."
 excerpt: 'CMU 11-785 Course Project, Jan 2023 – May 2023'
 kind: CMU 11-785 Course Project
 dates: Jan 2023 – May 2023

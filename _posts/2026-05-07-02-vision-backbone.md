@@ -1,4 +1,6 @@
 ---
+header:
+  og_image: og/vla-02.png
 title: "VLA From Scratch, Part 2: Borrowing a vision encoder"
 date: 2026-05-07 10:59:18 -0700
 permalink: /blog/vla-from-scratch/02-vision-backbone/

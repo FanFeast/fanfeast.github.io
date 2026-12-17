@@ -1,4 +1,6 @@
 ---
+header:
+  og_image: og/vla-09.png
 title: "VLA From Scratch, Part 9: Latency is the last boss"
 date: 2026-07-20 14:46:33 -0700
 permalink: /blog/vla-from-scratch/09-eval-and-deploy/

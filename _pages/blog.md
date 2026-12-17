@@ -1,4 +1,7 @@
 ---
+excerpt: "VLA From Scratch: a ten-part series that builds a Vision-Language-Action model from a toy CNN to a SmolVLA-style policy, with every result measured."
+header:
+  og_image: og/blog.png
 layout: archive
 title: "Blog"
 permalink: /blog/
